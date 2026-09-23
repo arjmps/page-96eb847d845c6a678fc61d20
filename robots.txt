@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://njery.com/sitemap.xml
